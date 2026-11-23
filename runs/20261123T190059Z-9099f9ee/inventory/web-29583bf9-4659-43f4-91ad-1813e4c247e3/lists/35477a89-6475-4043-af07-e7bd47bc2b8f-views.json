@@ -1,0 +1,30 @@
+[
+  {
+    "viewQuery": "<OrderBy><FieldRef Name=\"FileLeafRef\" /></OrderBy>",
+    "serverRelativeUrl": "/sites/BMIERP/AgentAssets/Forms/AllItems.aspx",
+    "title": "All Documents",
+    "id": "8aa5495f-e6f6-486a-b50d-100fec2b05f0",
+    "rowLimit": 30
+  },
+  {
+    "viewQuery": "<OrderBy><FieldRef Name=\"FileLeafRef\" /></OrderBy>",
+    "serverRelativeUrl": "/sites/BMIERP/AgentAssets/Forms/Combine.aspx",
+    "title": "Merge Documents",
+    "id": "db9fc95a-5d12-46dd-a054-5e65bd8784e3",
+    "rowLimit": 30
+  },
+  {
+    "viewQuery": "<OrderBy><FieldRef Name=\"FileLeafRef\" /></OrderBy><Where><Neq><FieldRef Name=\"xd_Signature\" /><Value Type=\"Boolean\">1</Value></Neq></Where>",
+    "serverRelativeUrl": "/sites/BMIERP/AgentAssets/Forms/repair.aspx",
+    "title": "Relink Documents",
+    "id": "d95cedad-6911-4514-b100-c0cca3daea33",
+    "rowLimit": 30
+  },
+  {
+    "viewQuery": "<OrderBy><FieldRef Name=\"LinkFilename\" /></OrderBy>",
+    "serverRelativeUrl": "/sites/BMIERP/AgentAssets/Forms/Thumbnails.aspx",
+    "title": "assetLibTemp",
+    "id": "51793fa7-23de-4206-b5e3-96f4a8b58ae8",
+    "rowLimit": 20
+  }
+]

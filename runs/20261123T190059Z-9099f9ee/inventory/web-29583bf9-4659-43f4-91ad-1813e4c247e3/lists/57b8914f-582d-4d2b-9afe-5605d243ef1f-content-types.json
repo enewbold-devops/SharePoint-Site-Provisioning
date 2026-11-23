@@ -1,0 +1,12 @@
+[
+  {
+    "group": "Document Content Types",
+    "name": "Document",
+    "id": "0x010100B58495160F182F4C8AB91A60DBF8A061"
+  },
+  {
+    "group": "Folder Content Types",
+    "name": "Folder",
+    "id": "0x012000F4E6D55BA8A3E14D96748DE8103F2777"
+  }
+]

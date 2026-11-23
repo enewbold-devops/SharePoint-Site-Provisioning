@@ -1,0 +1,22 @@
+[
+  {
+    "id": "0x0101009D1CB255DA76424F860D91F20E6C4118009987F65A6E14A74382DCB3EBAB22361A",
+    "group": "Document Content Types",
+    "name": "Site Page"
+  },
+  {
+    "id": "0x012000183AD520A5413A4E991D997D26DAFEDD",
+    "group": "Folder Content Types",
+    "name": "Folder"
+  },
+  {
+    "id": "0x0101009D1CB255DA76424F860D91F20E6C4118002A50BFCFB7614729B56886FADA02339B00837EA28852EDA44C8F20107493033524",
+    "group": "Document Content Types",
+    "name": "Repost Page"
+  },
+  {
+    "id": "0x0101009D1CB255DA76424F860D91F20E6C411800EE3B4FE2C29A4DCDB55229ADEB3DBFE40096C011214AB64046838D6531CAA40402",
+    "group": "Document Content Types",
+    "name": "Html Page"
+  }
+]

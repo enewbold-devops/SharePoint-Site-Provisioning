@@ -1,0 +1,17 @@
+[
+  {
+    "group": "_Hidden",
+    "name": "Person",
+    "id": "0x010A00CC81E69161F5D1419B1ED8BF55F6630D"
+  },
+  {
+    "group": "_Hidden",
+    "name": "SharePointGroup",
+    "id": "0x010B0051A096E603EF5145AE86F717B18F9545"
+  },
+  {
+    "group": "_Hidden",
+    "name": "DomainGroup",
+    "id": "0x010C00BF1E5E270616B044B54C2F0151D26E9B"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0.0",
+  "lists": [
+    {
+      "webUrl": "https://source-tenant.sharepoint.com/sites/source-site",
+      "listId": "00000000-0000-0000-0000-000000000000",
+      "title": "Example list",
+      "selected": false,
+      "description": "Discovery generates the actual file. Each list requires its own Yes answer before data export; document libraries are excluded."
+    }
+  ]
+}

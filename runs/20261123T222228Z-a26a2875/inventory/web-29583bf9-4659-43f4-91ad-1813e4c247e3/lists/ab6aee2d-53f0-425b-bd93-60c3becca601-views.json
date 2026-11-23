@@ -1,0 +1,9 @@
+[
+  {
+    "rowLimit": 30,
+    "id": "b2eee90f-0e94-464d-8c98-273c64041722",
+    "viewQuery": "<OrderBy><FieldRef Name=\"FileLeafRef\" /></OrderBy>",
+    "title": "Solutions",
+    "serverRelativeUrl": "/sites/BMIERP/_catalogs/solutions/Forms/AllItems.aspx"
+  }
+]

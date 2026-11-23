@@ -1,0 +1,9 @@
+[
+  {
+    "viewQuery": "<OrderBy><FieldRef Name=\"FormRelativeUrl\" /></OrderBy>",
+    "serverRelativeUrl": "/sites/BMIERP/IWConvertedForms/Forms/AllItems.aspx",
+    "title": "All Forms",
+    "id": "2d903d82-976c-4c4b-ac37-26f85bf9bf7d",
+    "rowLimit": 30
+  }
+]

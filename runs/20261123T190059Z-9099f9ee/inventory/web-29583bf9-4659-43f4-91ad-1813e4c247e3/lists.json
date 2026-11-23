@@ -1,0 +1,397 @@
+[
+  {
+    "id": "35477a89-6475-4043-af07-e7bd47bc2b8f",
+    "baseType": "DocumentLibrary",
+    "itemCount": 2,
+    "security": {
+      "assignments": [],
+      "hasUniqueRoleAssignments": false
+    },
+    "title": "Agent Assets",
+    "hidden": false
+  },
+  {
+    "id": "17d6b62a-e74f-49f5-90ae-bc75b2462252",
+    "baseType": "GenericList",
+    "itemCount": 0,
+    "security": {
+      "assignments": [],
+      "hasUniqueRoleAssignments": false
+    },
+    "title": "appdata",
+    "hidden": true
+  },
+  {
+    "id": "c3207970-114c-45cb-ac03-913c0e807feb",
+    "baseType": "DocumentLibrary",
+    "itemCount": 0,
+    "security": {
+      "assignments": [],
+      "hasUniqueRoleAssignments": false
+    },
+    "title": "appfiles",
+    "hidden": true
+  },
+  {
+    "id": "d1e2ffd3-220e-4d5b-a37c-d59478f2a0f3",
+    "baseType": "GenericList",
+    "itemCount": 0,
+    "security": {
+      "assignments": [],
+      "hasUniqueRoleAssignments": false
+    },
+    "title": "BMI Budget Plan Approvals",
+    "hidden": false
+  },
+  {
+    "id": "6a6b00e4-ec4f-471c-86fd-d6407088faed",
+    "baseType": "GenericList",
+    "itemCount": 1,
+    "security": {
+      "assignments": [],
+      "hasUniqueRoleAssignments": false
+    },
+    "title": "BMI Cost Center",
+    "hidden": false
+  },
+  {
+    "id": "14101e81-3e1f-4b1b-9046-c86bbf981127",
+    "baseType": "GenericList",
+    "itemCount": 5,
+    "security": {
+      "assignments": [],
+      "hasUniqueRoleAssignments": false
+    },
+    "title": "BMI Department",
+    "hidden": false
+  },
+  {
+    "id": "4771293f-02a1-4af2-b28f-29d4320ca20c",
+    "baseType": "GenericList",
+    "itemCount": 18,
+    "security": {
+      "assignments": [],
+      "hasUniqueRoleAssignments": false
+    },
+    "title": "Composed Looks",
+    "hidden": true
+  },
+  {
+    "id": "745376e5-7c55-4dd9-aa12-c2cbb2c92c64",
+    "baseType": "DocumentLibrary",
+    "itemCount": 0,
+    "security": {
+      "assignments": [],
+      "hasUniqueRoleAssignments": true
+    },
+    "title": "Converted Forms",
+    "hidden": true
+  },
+  {
+    "id": "cbf5a0a9-6c9e-431b-a574-55f92142b36d",
+    "baseType": "DocumentLibrary",
+    "itemCount": 0,
+    "security": {
+      "assignments": [],
+      "hasUniqueRoleAssignments": false
+    },
+    "title": "Documents",
+    "hidden": false
+  },
+  {
+    "id": "9d121a69-e2d0-4686-baad-00433408bbac",
+    "baseType": "GenericList",
+    "itemCount": 0,
+    "security": {
+      "assignments": [],
+      "hasUniqueRoleAssignments": false
+    },
+    "title": "Events",
+    "hidden": false
+  },
+  {
+    "id": "55b34e39-d955-4ac6-ba28-80ebbdbf8b95",
+    "baseType": "DocumentLibrary",
+    "itemCount": 0,
+    "security": {
+      "assignments": [],
+      "hasUniqueRoleAssignments": false
+    },
+    "title": "Form Templates",
+    "hidden": false
+  },
+  {
+    "id": "9c99cbb4-3e86-4cbb-a105-c5f96e7aad00",
+    "baseType": "DocumentLibrary",
+    "itemCount": 0,
+    "security": {
+      "assignments": [],
+      "hasUniqueRoleAssignments": false
+    },
+    "title": "ITS Budget Files",
+    "hidden": false
+  },
+  {
+    "id": "3bb07e81-754e-474e-8b09-d48fe12dcafc",
+    "baseType": "GenericList",
+    "itemCount": 2,
+    "security": {
+      "assignments": [],
+      "hasUniqueRoleAssignments": false
+    },
+    "title": "ITS Budget Plan",
+    "hidden": false
+  },
+  {
+    "id": "ad16f960-8bca-4e68-bad1-e4ac86500c83",
+    "baseType": "GenericList",
+    "itemCount": 1,
+    "security": {
+      "assignments": [],
+      "hasUniqueRoleAssignments": false
+    },
+    "title": "ITS Monthly Actual",
+    "hidden": false
+  },
+  {
+    "id": "fd3b4adf-e4d6-45fc-a848-37df5a3e14a1",
+    "baseType": "DocumentLibrary",
+    "itemCount": 0,
+    "security": {
+      "assignments": [],
+      "hasUniqueRoleAssignments": false
+    },
+    "title": "List Template Gallery",
+    "hidden": true
+  },
+  {
+    "id": "e62e0401-97aa-4ef3-92ff-0a14589c0762",
+    "baseType": "DocumentLibrary",
+    "itemCount": 175,
+    "security": {
+      "assignments": [],
+      "hasUniqueRoleAssignments": false
+    },
+    "title": "Master Page Gallery",
+    "hidden": true
+  },
+  {
+    "id": "9020bad4-68f4-4f22-a9fc-db6d50c47773",
+    "baseType": "DocumentLibrary",
+    "itemCount": 7,
+    "security": {
+      "assignments": [
+        {
+          "loginName": "BMI ERP Owners",
+          "roles": [
+            {
+              "roleTypeKind": "Administrator",
+              "name": "Full Control",
+              "id": 1073741829
+            }
+          ],
+          "principalType": "SharePointGroup",
+          "principalId": 3,
+          "principalTitle": "BMI ERP Owners"
+        },
+        {
+          "loginName": "BMI ERP Visitors",
+          "roles": [
+            {
+              "roleTypeKind": "Reader",
+              "name": "Read",
+              "id": 1073741826
+            }
+          ],
+          "principalType": "SharePointGroup",
+          "principalId": 4,
+          "principalTitle": "BMI ERP Visitors"
+        },
+        {
+          "loginName": "BMI ERP Members",
+          "roles": [
+            {
+              "roleTypeKind": "Editor",
+              "name": "Edit",
+              "id": 1073741830
+            }
+          ],
+          "principalType": "SharePointGroup",
+          "principalId": 5,
+          "principalTitle": "BMI ERP Members"
+        },
+        {
+          "loginName": "Limited Access System Group For List 8de8b081-6016-40be-bcae-49aded97ffbd",
+          "roles": [
+            {
+              "roleTypeKind": "Guest",
+              "name": "Limited Access",
+              "id": 1073741825
+            }
+          ],
+          "principalType": "SharePointGroup",
+          "principalId": 12,
+          "principalTitle": "Limited Access System Group For List 8de8b081-6016-40be-bcae-49aded97ffbd"
+        }
+      ],
+      "hasUniqueRoleAssignments": true
+    },
+    "title": "Site Assets",
+    "hidden": false
+  },
+  {
+    "id": "8de8b081-6016-40be-bcae-49aded97ffbd",
+    "baseType": "DocumentLibrary",
+    "itemCount": 2,
+    "security": {
+      "assignments": [
+        {
+          "loginName": "BMI ERP Owners",
+          "roles": [
+            {
+              "roleTypeKind": "Administrator",
+              "name": "Full Control",
+              "id": 1073741829
+            }
+          ],
+          "principalType": "SharePointGroup",
+          "principalId": 3,
+          "principalTitle": "BMI ERP Owners"
+        },
+        {
+          "loginName": "BMI ERP Visitors",
+          "roles": [
+            {
+              "roleTypeKind": "Reader",
+              "name": "Read",
+              "id": 1073741826
+            }
+          ],
+          "principalType": "SharePointGroup",
+          "principalId": 4,
+          "principalTitle": "BMI ERP Visitors"
+        },
+        {
+          "loginName": "BMI ERP Members",
+          "roles": [
+            {
+              "roleTypeKind": "Editor",
+              "name": "Edit",
+              "id": 1073741830
+            }
+          ],
+          "principalType": "SharePointGroup",
+          "principalId": 5,
+          "principalTitle": "BMI ERP Members"
+        },
+        {
+          "loginName": "Limited Access System Group For List 8de8b081-6016-40be-bcae-49aded97ffbd",
+          "roles": [
+            {
+              "roleTypeKind": "Guest",
+              "name": "Limited Access",
+              "id": 1073741825
+            }
+          ],
+          "principalType": "SharePointGroup",
+          "principalId": 12,
+          "principalTitle": "Limited Access System Group For List 8de8b081-6016-40be-bcae-49aded97ffbd"
+        }
+      ],
+      "hasUniqueRoleAssignments": true
+    },
+    "title": "Site Pages",
+    "hidden": false
+  },
+  {
+    "id": "ab6aee2d-53f0-425b-bd93-60c3becca601",
+    "baseType": "DocumentLibrary",
+    "itemCount": 0,
+    "security": {
+      "assignments": [],
+      "hasUniqueRoleAssignments": false
+    },
+    "title": "Solution Gallery",
+    "hidden": true
+  },
+  {
+    "id": "57b8914f-582d-4d2b-9afe-5605d243ef1f",
+    "baseType": "DocumentLibrary",
+    "itemCount": 0,
+    "security": {
+      "assignments": [],
+      "hasUniqueRoleAssignments": false
+    },
+    "title": "Style Library",
+    "hidden": false
+  },
+  {
+    "id": "3dd80c98-86d2-47a6-9a78-a1759ea5f0ac",
+    "baseType": "GenericList",
+    "itemCount": 5,
+    "security": {
+      "assignments": [
+        {
+          "loginName": "c:0(.s|true",
+          "roles": [
+            {
+              "roleTypeKind": "Reader",
+              "name": "Read",
+              "id": 1073741826
+            }
+          ],
+          "principalType": "SecurityGroup",
+          "principalId": 7,
+          "principalTitle": "Everyone"
+        }
+      ],
+      "hasUniqueRoleAssignments": true
+    },
+    "title": "TaxonomyHiddenList",
+    "hidden": true
+  },
+  {
+    "id": "50ac8ac7-abe7-49e5-849f-ce5c1c6f22e7",
+    "baseType": "DocumentLibrary",
+    "itemCount": 41,
+    "security": {
+      "assignments": [],
+      "hasUniqueRoleAssignments": false
+    },
+    "title": "Theme Gallery",
+    "hidden": true
+  },
+  {
+    "id": "c5b3bbb9-f3f1-4c5d-98a6-247a6708cb3a",
+    "baseType": "GenericList",
+    "itemCount": 14,
+    "security": {
+      "assignments": [],
+      "hasUniqueRoleAssignments": true
+    },
+    "title": "User Information List",
+    "hidden": true
+  },
+  {
+    "id": "3b669d62-f077-4414-bf9b-4eeefef60715",
+    "baseType": "DocumentLibrary",
+    "itemCount": 6,
+    "security": {
+      "assignments": [],
+      "hasUniqueRoleAssignments": false
+    },
+    "title": "Web Part Gallery",
+    "hidden": true
+  },
+  {
+    "id": "8826d645-ce45-436e-ac71-efc450d843ca",
+    "baseType": "GenericList",
+    "itemCount": 68,
+    "security": {
+      "assignments": [],
+      "hasUniqueRoleAssignments": false
+    },
+    "title": "Web Template Extensions",
+    "hidden": true
+  }
+]

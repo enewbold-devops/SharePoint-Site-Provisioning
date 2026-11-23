@@ -1,0 +1,12 @@
+[
+  {
+    "id": "0x0100253E18BD5802BD4686A68C3B537AB5B0",
+    "group": "List Content Types",
+    "name": "Item"
+  },
+  {
+    "id": "0x0120004ACDABB678FBA24EB38B110C5D73001F",
+    "group": "Folder Content Types",
+    "name": "Folder"
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "viewQuery": null,
+    "serverRelativeUrl": "/sites/BMIERP/_catalogs/design/AllItems.aspx",
+    "title": "All Items",
+    "id": "6e5dc266-f17f-4ceb-8903-fd5eec81bd20",
+    "rowLimit": 30
+  },
+  {
+    "viewQuery": "<OrderBy><FieldRef Name=\"DisplayOrder\" Ascending=\"TRUE\" /></OrderBy>",
+    "serverRelativeUrl": "/sites/BMIERP/_catalogs/design/Thumbnail.aspx",
+    "title": "Thumbnails",
+    "id": "73225c88-a15b-4c74-90bc-1c341703da9e",
+    "rowLimit": 18
+  }
+]

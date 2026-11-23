@@ -1,0 +1,9 @@
+[
+  {
+    "rowLimit": 30,
+    "id": "8b96681f-d716-4190-b171-1184fb60b5c4",
+    "viewQuery": "<OrderBy><FieldRef Name=\"FileRef\" /></OrderBy>",
+    "title": "All Templates",
+    "serverRelativeUrl": "/sites/BMIERP/_catalogs/lt/Forms/AllItems.aspx"
+  }
+]

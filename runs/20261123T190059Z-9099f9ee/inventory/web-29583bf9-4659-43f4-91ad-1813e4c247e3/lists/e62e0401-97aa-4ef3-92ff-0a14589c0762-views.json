@@ -1,0 +1,9 @@
+[
+  {
+    "viewQuery": "<OrderBy><FieldRef Name=\"FileLeafRef\" /></OrderBy>",
+    "serverRelativeUrl": "/sites/BMIERP/_catalogs/masterpage/Forms/AllItems.aspx",
+    "title": "All Master Pages",
+    "id": "a1eec8da-78e0-4581-851a-3b329dc475c0",
+    "rowLimit": 30
+  }
+]

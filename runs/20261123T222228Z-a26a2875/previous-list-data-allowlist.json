@@ -1,0 +1,140 @@
+{
+  "lists": [
+    {
+      "title": "appdata",
+      "estimatedColumns": 83,
+      "webKey": "web-29583bf9-4659-43f4-91ad-1813e4c247e3",
+      "selected": false,
+      "hidden": true,
+      "listId": "17d6b62a-e74f-49f5-90ae-bc75b2462252",
+      "answeredUtc": "2026-11-23T19:02:31.4166602Z",
+      "estimatedItems": 0,
+      "answer": "No",
+      "webUrl": "https://enewbold.sharepoint.com/sites/BMIERP"
+    },
+    {
+      "title": "BMI Budget Plan Approvals",
+      "estimatedColumns": 94,
+      "webKey": "web-29583bf9-4659-43f4-91ad-1813e4c247e3",
+      "selected": true,
+      "hidden": false,
+      "listId": "d1e2ffd3-220e-4d5b-a37c-d59478f2a0f3",
+      "answeredUtc": "2026-11-23T19:02:33.1372457Z",
+      "estimatedItems": 0,
+      "answer": "Yes",
+      "webUrl": "https://enewbold.sharepoint.com/sites/BMIERP"
+    },
+    {
+      "title": "BMI Cost Center",
+      "estimatedColumns": 89,
+      "webKey": "web-29583bf9-4659-43f4-91ad-1813e4c247e3",
+      "selected": true,
+      "hidden": false,
+      "listId": "6a6b00e4-ec4f-471c-86fd-d6407088faed",
+      "answeredUtc": "2026-11-23T19:02:34.4561696Z",
+      "estimatedItems": 1,
+      "answer": "Yes",
+      "webUrl": "https://enewbold.sharepoint.com/sites/BMIERP"
+    },
+    {
+      "title": "BMI Department",
+      "estimatedColumns": 88,
+      "webKey": "web-29583bf9-4659-43f4-91ad-1813e4c247e3",
+      "selected": true,
+      "hidden": false,
+      "listId": "14101e81-3e1f-4b1b-9046-c86bbf981127",
+      "answeredUtc": "2026-11-23T19:02:35.1803969Z",
+      "estimatedItems": 5,
+      "answer": "Yes",
+      "webUrl": "https://enewbold.sharepoint.com/sites/BMIERP"
+    },
+    {
+      "title": "Composed Looks",
+      "estimatedColumns": 89,
+      "webKey": "web-29583bf9-4659-43f4-91ad-1813e4c247e3",
+      "selected": false,
+      "hidden": true,
+      "listId": "4771293f-02a1-4af2-b28f-29d4320ca20c",
+      "answeredUtc": "2026-11-23T19:02:36.5203620Z",
+      "estimatedItems": 18,
+      "answer": "No",
+      "webUrl": "https://enewbold.sharepoint.com/sites/BMIERP"
+    },
+    {
+      "title": "Events",
+      "estimatedColumns": 109,
+      "webKey": "web-29583bf9-4659-43f4-91ad-1813e4c247e3",
+      "selected": false,
+      "hidden": false,
+      "listId": "9d121a69-e2d0-4686-baad-00433408bbac",
+      "answeredUtc": "2026-11-23T19:02:37.4559364Z",
+      "estimatedItems": 0,
+      "answer": "No",
+      "webUrl": "https://enewbold.sharepoint.com/sites/BMIERP"
+    },
+    {
+      "title": "ITS Budget Plan",
+      "estimatedColumns": 94,
+      "webKey": "web-29583bf9-4659-43f4-91ad-1813e4c247e3",
+      "selected": true,
+      "hidden": false,
+      "listId": "3bb07e81-754e-474e-8b09-d48fe12dcafc",
+      "answeredUtc": "2026-11-23T19:02:39.1600313Z",
+      "estimatedItems": 2,
+      "answer": "Yes",
+      "webUrl": "https://enewbold.sharepoint.com/sites/BMIERP"
+    },
+    {
+      "title": "ITS Monthly Actual",
+      "estimatedColumns": 96,
+      "webKey": "web-29583bf9-4659-43f4-91ad-1813e4c247e3",
+      "selected": true,
+      "hidden": false,
+      "listId": "ad16f960-8bca-4e68-bad1-e4ac86500c83",
+      "answeredUtc": "2026-11-23T19:02:39.7918400Z",
+      "estimatedItems": 1,
+      "answer": "Yes",
+      "webUrl": "https://enewbold.sharepoint.com/sites/BMIERP"
+    },
+    {
+      "title": "TaxonomyHiddenList",
+      "estimatedColumns": 194,
+      "webKey": "web-29583bf9-4659-43f4-91ad-1813e4c247e3",
+      "selected": false,
+      "hidden": true,
+      "listId": "3dd80c98-86d2-47a6-9a78-a1759ea5f0ac",
+      "answeredUtc": "2026-11-23T19:02:42.7085189Z",
+      "estimatedItems": 5,
+      "answer": "No",
+      "webUrl": "https://enewbold.sharepoint.com/sites/BMIERP"
+    },
+    {
+      "title": "User Information List",
+      "estimatedColumns": 133,
+      "webKey": "web-29583bf9-4659-43f4-91ad-1813e4c247e3",
+      "selected": false,
+      "hidden": true,
+      "listId": "c5b3bbb9-f3f1-4c5d-98a6-247a6708cb3a",
+      "answeredUtc": "2026-11-23T19:02:43.5923303Z",
+      "estimatedItems": 14,
+      "answer": "No",
+      "webUrl": "https://enewbold.sharepoint.com/sites/BMIERP"
+    },
+    {
+      "title": "Web Template Extensions",
+      "estimatedColumns": 104,
+      "webKey": "web-29583bf9-4659-43f4-91ad-1813e4c247e3",
+      "selected": false,
+      "hidden": true,
+      "listId": "8826d645-ce45-436e-ac71-efc450d843ca",
+      "answeredUtc": "2026-11-23T19:02:44.3003284Z",
+      "estimatedItems": 68,
+      "answer": "No",
+      "webUrl": "https://enewbold.sharepoint.com/sites/BMIERP"
+    }
+  ],
+  "confirmationMode": "PerList",
+  "confirmedUtc": "2026-11-23T19:02:44.3207281Z",
+  "sourceUrl": "https://enewbold.sharepoint.com/sites/BMIERP",
+  "schemaVersion": "1.0.0"
+}

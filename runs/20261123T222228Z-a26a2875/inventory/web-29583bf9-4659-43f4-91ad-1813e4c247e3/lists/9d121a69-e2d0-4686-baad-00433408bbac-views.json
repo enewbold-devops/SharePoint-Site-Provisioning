@@ -1,0 +1,23 @@
+[
+  {
+    "rowLimit": 30,
+    "id": "ce69cd2b-6723-4342-b1b8-45605cb7b81d",
+    "viewQuery": "<Where><DateRangesOverlap><FieldRef Name=\"EventDate\" /><FieldRef Name=\"EndDate\" /><FieldRef Name=\"RecurrenceID\" /><Value Type=\"DateTime\"><Month /></Value></DateRangesOverlap></Where>",
+    "title": "Calendar",
+    "serverRelativeUrl": "/sites/BMIERP/Lists/Events/calendar.aspx"
+  },
+  {
+    "rowLimit": 30,
+    "id": "e4f3e716-0f84-460d-9ffe-d11aa29054eb",
+    "viewQuery": "<OrderBy><FieldRef Name=\"EventDate\" /></OrderBy>",
+    "title": "All Events",
+    "serverRelativeUrl": "/sites/BMIERP/Lists/Events/AllItems.aspx"
+  },
+  {
+    "rowLimit": 30,
+    "id": "ebde1995-6a8d-45b8-ad03-93283d84ad35",
+    "viewQuery": "<Where><DateRangesOverlap><FieldRef Name=\"EventDate\" /><FieldRef Name=\"EndDate\" /><FieldRef Name=\"RecurrenceID\" /><Value Type=\"DateTime\"><Now /></Value></DateRangesOverlap></Where><OrderBy><FieldRef Name=\"EventDate\" /></OrderBy>",
+    "title": "Current Events",
+    "serverRelativeUrl": "/sites/BMIERP/Lists/Events/MyItems.aspx"
+  }
+]

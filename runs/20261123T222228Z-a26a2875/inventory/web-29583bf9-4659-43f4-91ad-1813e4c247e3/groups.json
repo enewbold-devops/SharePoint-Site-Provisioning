@@ -1,0 +1,38 @@
+[
+  {
+    "loginName": "BMI ERP Members",
+    "id": 5,
+    "description": null,
+    "title": "BMI ERP Members"
+  },
+  {
+    "loginName": "BMI ERP Owners",
+    "id": 3,
+    "description": null,
+    "title": "BMI ERP Owners"
+  },
+  {
+    "loginName": "BMI ERP Visitors",
+    "id": 4,
+    "description": null,
+    "title": "BMI ERP Visitors"
+  },
+  {
+    "loginName": "Limited Access System Group For List 8de8b081-6016-40be-bcae-49aded97ffbd",
+    "id": 12,
+    "description": "Limited Access System Group For List 8de8b081-6016-40be-bcae-49aded97ffbd",
+    "title": "Limited Access System Group For List 8de8b081-6016-40be-bcae-49aded97ffbd"
+  },
+  {
+    "loginName": "Limited Access System Group For Web 29583bf9-4659-43f4-91ad-1813e4c247e3",
+    "id": 13,
+    "description": "Limited Access System Group For Web 29583bf9-4659-43f4-91ad-1813e4c247e3",
+    "title": "Limited Access System Group For Web 29583bf9-4659-43f4-91ad-1813e4c247e3"
+  },
+  {
+    "loginName": "SharingLinks.374ed5b0-b3d3-4498-a0ce-42e23187ac1f.OrganizationEdit.3f476815-f931-41bb-834a-5e6caec57527",
+    "id": 11,
+    "description": "This is a sharing link group.",
+    "title": "SharingLinks.374ed5b0-b3d3-4498-a0ce-42e23187ac1f.OrganizationEdit.3f476815-f931-41bb-834a-5e6caec57527"
+  }
+]

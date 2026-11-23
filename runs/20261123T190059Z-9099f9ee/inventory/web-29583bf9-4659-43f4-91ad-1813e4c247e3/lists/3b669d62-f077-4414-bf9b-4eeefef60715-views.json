@@ -1,0 +1,9 @@
+[
+  {
+    "viewQuery": "<OrderBy><FieldRef Name=\"FileLeafRef\" /></OrderBy>",
+    "serverRelativeUrl": "/sites/BMIERP/_catalogs/wp/Forms/AllItems.aspx",
+    "title": "All Web Parts",
+    "id": "b20cd1d4-a17e-4dc3-9f24-8ab9c3c077a3",
+    "rowLimit": 30
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "group": "Document Content Types",
+    "name": "Master Page",
+    "id": "0x010105007472714809042546BA34036C490F2382"
+  },
+  {
+    "group": "Document Content Types",
+    "name": "Master Page Preview",
+    "id": "0x01010600A0297C41BEA8F442825A7F1E289BD485"
+  },
+  {
+    "group": "Display Template Content Types",
+    "name": "JavaScript Display Template",
+    "id": "0x0101002039C03B61C64EC4A04F5361F385106800BEF44E2293FB6D4CA647ED3A341D77DA"
+  },
+  {
+    "group": "Document Content Types",
+    "name": "Document",
+    "id": "0x010100E4957EED9C3CA348AB49F177C2731A20"
+  },
+  {
+    "group": "Folder Content Types",
+    "name": "Folder",
+    "id": "0x012000B71279E86A86D84F9CEE1DCC32975C10"
+  },
+  {
+    "group": "_Hidden",
+    "name": "Display Template Code",
+    "id": "0x0101002039C03B61C64EC4A04F5361F38510660500FB0DACB3A088D24BB5CFAF321069ED5F"
+  },
+  {
+    "group": "_Hidden",
+    "name": "Design File",
+    "id": "0x010100C5033D6CFB8447359FB795C8A73A2B1900D95D51A45E80474C8BD9189D3A92B37C"
+  }
+]

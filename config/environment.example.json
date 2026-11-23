@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "2.0.0-proposed",
+  "projectName": "sharepoint-site-provisioning",
+  "source": {
+    "siteCollectionUrl": "https://source-tenant.sharepoint.com/sites/source-site",
+    "tenantId": "<source-tenant-id>",
+    "entraClientId": "<source-application-client-id>",
+    "authentication": { "method": "Interactive" }
+  },
+  "target": {
+    "siteCollectionUrl": "https://target-tenant.sharepoint.com/sites/target-site",
+    "tenantId": "<target-tenant-id>",
+    "entraClientId": "<target-application-client-id>",
+    "authentication": { "method": "Interactive" },
+    "siteMode": "Existing",
+    "siteType": "<choose-when-creating-site>"
+  },
+  "export": {
+    "includeSubwebs": true,
+    "includeHiddenListsInInventory": true,
+    "includeHiddenListsInTemplates": false,
+    "includeListItems": true,
+    "listDataSelection": "DiscoveredAllowlist",
+    "listDataAllowlistPath": "config/list-data-allowlist.json",
+    "includeLibraryDocuments": false,
+    "includeListAttachments": false,
+    "includeListItemVersions": false,
+    "includePagesAndPageContents": false,
+    "includeFilesAndBrandingAssets": false,
+    "includeSiteGroups": true,
+    "inventoryGroupMembership": false,
+    "inventoryUniqueListPermissions": true,
+    "inventoryItemAndFolderPermissions": false,
+    "experimentalProvisioningEngine": false
+  },
+  "deployment": {
+    "identityMapPath": "config/identity-map.json",
+    "unresolvedPrincipalAction": "Fail",
+    "applySecurity": false,
+    "provisionSharePointGroups": true,
+    "applySharePointGroupRoleAssignments": true,
+    "copySourceGroupMembership": false,
+    "importListData": false,
+    "unresolvedDataReferenceAction": "Fail"
+  },
+  "paths": {
+    "runRoot": "runs",
+    "packageRoot": "packages"
+  }
+}
