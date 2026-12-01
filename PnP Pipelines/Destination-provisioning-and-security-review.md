@@ -1,5 +1,7 @@
 # Destination provisioning and security recreation review
 
+## Alan Newbold | AI Solutions Engineer | developer@e-newbold.com
+
 Status: requirements and proposed design. Destination deployment, security recreation, list-data import, and target validation are not implemented. The current exporter is an unverified foundation; its results must not be assumed complete or ready to apply.
 
 ## Desired result
