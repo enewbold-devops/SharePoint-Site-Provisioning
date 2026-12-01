@@ -1,9 +1,0 @@
-[
-  {
-    "rowLimit": 30,
-    "id": "02a531d3-aaa9-4085-94b9-c720cd9c4c5f",
-    "viewQuery": "<OrderBy><FieldRef Name=\"ID\" /></OrderBy>",
-    "title": "All Items",
-    "serverRelativeUrl": "/sites/BMIERP/Lists/TaxonomyHiddenList/AllItems.aspx"
-  }
-]
