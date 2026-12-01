@@ -1,5 +1,7 @@
 # SharePoint site collection provisioning: design plan
 
+## Alan Newbold | AI Solutions Engineer | developer@e-newbold.com
+
 Status: design proposal, not an implemented or tested pipeline. The configuration and file names below are contracts for future implementation, not existing commands.
 
 ## Objective and boundary
@@ -112,13 +114,13 @@ Interactive authentication is the initial development path. An unattended profil
 
 Provide both an index and inspectable JSON/XML, independent of a live connection. Preserve normalized IDs plus original source values and API provenance; distinguish source values, desired template values and observed target values. Intended relationships include:
 
-| Object | Relationship | Example discovery surface |
-| --- | --- | --- |
-| Site collection | Contains root web | CSOM `Site.RootWeb` |
-| Web | Has parent, child webs, lists and role assignments | REST `/_api/web`, `/_api/web/webs`; CSOM `Web.Webs` |
-| List or library | Belongs to a web; has fields, views and content types | REST `/_api/web/lists`; CSOM `Web.Lists` |
-| Site group | Has members and an owner | REST `/_api/web/sitegroups`; CSOM `Web.SiteGroups` |
-| Role definition | Defines permissions available at the web | CSOM `Web.RoleDefinitions` |
+| Object          | Relationship                                                | Example discovery surface                                                             |
+| --------------- | ----------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| Site collection | Contains root web                                           | CSOM `Site.RootWeb`                                                                   |
+| Web             | Has parent, child webs, lists and role assignments          | REST `/_api/web`, `/_api/web/webs`; CSOM `Web.Webs`                                   |
+| List or library | Belongs to a web; has fields, views and content types       | REST `/_api/web/lists`; CSOM `Web.Lists`                                              |
+| Site group      | Has members and an owner                                    | REST `/_api/web/sitegroups`; CSOM `Web.SiteGroups`                                    |
+| Role definition | Defines permissions available at the web                    | CSOM `Web.RoleDefinitions`                                                            |
 | Role assignment | Binds a principal to role definitions on a securable object | REST `/_api/web/roleassignments`; CSOM `RoleAssignments` and `RoleDefinitionBindings` |
 
 REST examples are relative to the relevant web URL. Fetch required properties and related collections explicitly; follow continuation links and record query failures. Security inheritance and role assignments must be examined separately. The offline explorer should support browsing site -> web -> list -> fields/views/security, searching by name/ID/type, inspecting raw and normalized values, viewing parent/child relationships and cross-tenant references, and comparing what the inventory found with what the template represents. Its UI and query mechanism are implementation choices; no explorer is implemented yet.

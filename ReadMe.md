@@ -2,6 +2,8 @@
 
 # SharePoint PnP export orchestration — operator guide
 
+## Alan Newbold | AI Solutions Engineer | developer@e-newbold.com
+
 Export a SharePoint Online site collection's supported configuration and inventory, then export current records from the individual lists you confirm **Yes**. Review the results through automatic inspection reports or inspect an existing run entirely offline.
 
 **Location:** `2 - Design/ReadMe.md`  
@@ -14,17 +16,17 @@ Use the navigation links to jump to a task. Expand the **click to expand** secti
 
 ## Choose your task
 
-| I want to… | Go to | Contacts SharePoint? |
-| --- | --- | --- |
-| Run an export with an existing configuration | [Quick start](#quick-start) | Yes; interactive authentication |
-| Prepare a machine and source configuration | [First-time setup](#setup) | Local checks are offline; installation downloads a module |
-| Understand each Yes/No prompt | [Confirm list data](#confirmation) | Part of a live export |
-| Export configuration and inventory without records | [Inventory-only export](#inventory-only) | Yes; interactive authentication |
-| Validate saved export files | [Offline inspection](#inspection) | No |
-| Find and understand the exported files | [Output reference](#outputs) | No |
-| Understand warnings or a failed run | [Statuses](#statuses) and [Troubleshooting](#troubleshooting) | Reading saved diagnostics is offline |
-| Check supported field types and data limits | [Field coverage](#field-coverage) | No |
-| Run local verification checks | [Offline tests](#tests) | No |
+| I want to…                                         | Go to                                                         | Contacts SharePoint?                                      |
+| -------------------------------------------------- | ------------------------------------------------------------- | --------------------------------------------------------- |
+| Run an export with an existing configuration       | [Quick start](#quick-start)                                   | Yes; interactive authentication                           |
+| Prepare a machine and source configuration         | [First-time setup](#setup)                                    | Local checks are offline; installation downloads a module |
+| Understand each Yes/No prompt                      | [Confirm list data](#confirmation)                            | Part of a live export                                     |
+| Export configuration and inventory without records | [Inventory-only export](#inventory-only)                      | Yes; interactive authentication                           |
+| Validate saved export files                        | [Offline inspection](#inspection)                             | No                                                        |
+| Find and understand the exported files             | [Output reference](#outputs)                                  | No                                                        |
+| Understand warnings or a failed run                | [Statuses](#statuses) and [Troubleshooting](#troubleshooting) | Reading saved diagnostics is offline                      |
+| Check supported field types and data limits        | [Field coverage](#field-coverage)                             | No                                                        |
+| Run local verification checks                      | [Offline tests](#tests)                                       | No                                                        |
 
 <details>
 <summary><strong>Full navigation — click to expand</strong></summary>
@@ -55,16 +57,16 @@ Use the navigation links to jump to a task. Expand the **click to expand** secti
 
 The term **site collection export** describes this solution's supported scope, not every component stored in SharePoint. Inventory, templates and record selection have different coverage.
 
-| Component | Current behavior |
-| --- | --- |
-| Root web | Inventories the configured site collection root. A subweb URL is rejected as the starting point. |
-| Subwebs | Recursively discovers them when `export.includeSubwebs` is `true`. |
-| Lists and libraries | Inventories discovered lists and libraries, including hidden lists. |
-| List schemas | Saves field definitions and schema XML, views, and content types. |
-| Security inventory | Saves web role assignments, site group metadata, role definitions and uniquely secured list assignments. |
-| Provisioning XML | Extracts `Fields`, `ContentTypes`, and `Lists` handlers into one raw XML template per web. Hidden lists are not explicitly included in templates. |
-| List records | Exports current records only from generic lists individually answered Yes. Hidden generic lists can also be selected. |
-| Inspection | Checks saved artifacts and produces readable Markdown plus structured JSON findings. |
+| Component           | Current behavior                                                                                                                                  |
+| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Root web            | Inventories the configured site collection root. A subweb URL is rejected as the starting point.                                                  |
+| Subwebs             | Recursively discovers them when `export.includeSubwebs` is `true`.                                                                                |
+| Lists and libraries | Inventories discovered lists and libraries, including hidden lists.                                                                               |
+| List schemas        | Saves field definitions and schema XML, views, and content types.                                                                                 |
+| Security inventory  | Saves web role assignments, site group metadata, role definitions and uniquely secured list assignments.                                          |
+| Provisioning XML    | Extracts `Fields`, `ContentTypes`, and `Lists` handlers into one raw XML template per web. Hidden lists are not explicitly included in templates. |
+| List records        | Exports current records only from generic lists individually answered Yes. Hidden generic lists can also be selected.                             |
+| Inspection          | Checks saved artifacts and produces readable Markdown plus structured JSON findings.                                                              |
 
 **Excluded:** document/library binaries, list attachment files, item versions, comments, page bodies, branding assets, group membership, item/folder permissions and folder hierarchy. An attachment flag or file reference in a record does not mean its file was downloaded. Lists containing folder records fail because folder hierarchy export is not implemented.
 
@@ -101,13 +103,13 @@ If the project is moved, substitute its actual `2 - Design` path. Quotation mark
 `-- runs/                             Default output root
 ```
 
-| Path or parameter | Resolution rule |
-| --- | --- |
-| `-ConfigurationPath` on the export script | Relative to `2 - Design`, even if PowerShell is running elsewhere. Absolute paths are also accepted. |
-| `paths.runRoot` in configuration | Relative to `2 - Design`, or an absolute path. Default: `runs`. |
-| `export.listDataAllowlistPath` | Relative to `2 - Design`, or an absolute path. Default: `config/list-data-allowlist.json`. |
-| `-RunPath` on the inspection script | Relative to your **current working directory**, or an absolute path. Pass the run **directory**, not `manifest.json`. |
-| Script invocation paths such as `./PnP Pipelines/...` | Relative to your current working directory. |
+| Path or parameter                                     | Resolution rule                                                                                                       |
+| ----------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
+| `-ConfigurationPath` on the export script             | Relative to `2 - Design`, even if PowerShell is running elsewhere. Absolute paths are also accepted.                  |
+| `paths.runRoot` in configuration                      | Relative to `2 - Design`, or an absolute path. Default: `runs`.                                                       |
+| `export.listDataAllowlistPath`                        | Relative to `2 - Design`, or an absolute path. Default: `config/list-data-allowlist.json`.                            |
+| `-RunPath` on the inspection script                   | Relative to your **current working directory**, or an absolute path. Pass the run **directory**, not `manifest.json`. |
+| Script invocation paths such as `./PnP Pipelines/...` | Relative to your current working directory.                                                                           |
 
 Run output can contain business records and security information. The repository ignores the default `runs` directory and local `environment.json` files. Git ignore rules do not control access to those files. If you choose another output directory, manage its storage and Git exclusion accordingly.
 
@@ -179,15 +181,15 @@ Open the printed `inspection.md`, then inspect `manifest.json`. A completed inve
 
 ### Prerequisites
 
-| Requirement | What to check |
-| --- | --- |
-| PowerShell | Version **7.4.0 or later**, using `pwsh`. Windows PowerShell 5.1 is not supported by this solution. |
-| PnP.PowerShell | The orchestration imports **3.5.0 or later**. The saved source export used 3.5.0. Newer versions need their own compatibility verification. |
-| Source address | An HTTPS `*.sharepoint.com` **site collection root** URL, without query parameters, fragments or embedded credentials. |
-| Application registration | Your tenant-approved Entra application client ID and appropriate delegated permissions/consent for the intended reads. |
-| Operator access | Access to the intended webs, lists and records, plus the security metadata the inventory reads. Successful sign-in alone does not prove full coverage. |
-| Local storage | Write access and enough space for configuration, XML, JSON, JSONL and inspection reports. |
-| Interactive session | Someone available for authentication and the per-list Yes/No questions. |
+| Requirement              | What to check                                                                                                                                          |
+| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| PowerShell               | Version **7.4.0 or later**, using `pwsh`. Windows PowerShell 5.1 is not supported by this solution.                                                    |
+| PnP.PowerShell           | The orchestration imports **3.5.0 or later**. The saved source export used 3.5.0. Newer versions need their own compatibility verification.            |
+| Source address           | An HTTPS `*.sharepoint.com` **site collection root** URL, without query parameters, fragments or embedded credentials.                                 |
+| Application registration | Your tenant-approved Entra application client ID and appropriate delegated permissions/consent for the intended reads.                                 |
+| Operator access          | Access to the intended webs, lists and records, plus the security metadata the inventory reads. Successful sign-in alone does not prove full coverage. |
+| Local storage            | Write access and enough space for configuration, XML, JSON, JSONL and inspection reports.                                                              |
+| Interactive session      | Someone available for authentication and the per-list Yes/No questions.                                                                                |
 
 The installed PnP 3.5.0 module declares PowerShell 7.4.0 as its minimum. PnP's [installation guidance](https://pnp.github.io/powershell/articles/installation.html) describes installation and version requirements. PnP requires an application registration and permissions; its [authentication guidance](https://pnp.github.io/powershell/articles/authentication.html) explains the interactive flow. This orchestration implements only that authentication method.
 
@@ -255,43 +257,43 @@ JSON booleans must be `true` or `false`, without quotation marks. Keep required 
 
 ### Settings you can change for an export
 
-| Setting | Default/example | Meaning |
-| --- | --- | --- |
-| `source.siteCollectionUrl` | Your site collection root | Selects the source. |
-| `source.tenantId` | Your tenant ID/domain | Identifies the source tenant. |
-| `source.entraClientId` | Your application GUID | Used for interactive authentication. |
-| `export.includeSubwebs` | `true` | `true` includes discovered descendants; `false` restricts processing to the root web. |
-| `export.includeListItems` | `true` | Enables per-list prompts and confirmed record extraction. `false` skips both. |
-| `export.listDataAllowlistPath` | `config/list-data-allowlist.json` | Local discovery and decision file, regenerated on every run. |
-| `paths.runRoot` | `runs` | Parent directory for uniquely named runs. |
+| Setting                        | Default/example                   | Meaning                                                                               |
+| ------------------------------ | --------------------------------- | ------------------------------------------------------------------------------------- |
+| `source.siteCollectionUrl`     | Your site collection root         | Selects the source.                                                                   |
+| `source.tenantId`              | Your tenant ID/domain             | Identifies the source tenant.                                                         |
+| `source.entraClientId`         | Your application GUID             | Used for interactive authentication.                                                  |
+| `export.includeSubwebs`        | `true`                            | `true` includes discovered descendants; `false` restricts processing to the root web. |
+| `export.includeListItems`      | `true`                            | Enables per-list prompts and confirmed record extraction. `false` skips both.         |
+| `export.listDataAllowlistPath` | `config/list-data-allowlist.json` | Local discovery and decision file, regenerated on every run.                          |
+| `paths.runRoot`                | `runs`                            | Parent directory for uniquely named runs.                                             |
 
 ### Fixed values for this implementation
 
-| Setting | Required value |
-| --- | --- |
-| `schemaVersion` | `"2.0.0-proposed"` |
-| `source.authentication.method` | `"Interactive"` |
-| `export.listDataSelection` | `"DiscoveredAllowlist"` |
-| `export.includeHiddenListsInInventory` | `true` |
-| `export.includeHiddenListsInTemplates` | `false` |
-| `export.includeSiteGroups` | `true` |
-| `export.inventoryUniqueListPermissions` | `true` |
+| Setting                                 | Required value          |
+| --------------------------------------- | ----------------------- |
+| `schemaVersion`                         | `"2.0.0-proposed"`      |
+| `source.authentication.method`          | `"Interactive"`         |
+| `export.listDataSelection`              | `"DiscoveredAllowlist"` |
+| `export.includeHiddenListsInInventory`  | `true`                  |
+| `export.includeHiddenListsInTemplates`  | `false`                 |
+| `export.includeSiteGroups`              | `true`                  |
+| `export.inventoryUniqueListPermissions` | `true`                  |
 
 <details>
 <summary><strong>Unsupported switches and reserved settings — click to expand</strong></summary>
 
 All of the following must remain **`false`**. Setting them to `true` does not enable an export capability; configuration validation rejects the run.
 
-| Setting | Capability not implemented |
-| --- | --- |
-| `export.includeLibraryDocuments` | Library file binaries |
-| `export.includeListAttachments` | List attachment files |
-| `export.includeListItemVersions` | Record version history |
-| `export.includePagesAndPageContents` | Pages and page bodies |
-| `export.includeFilesAndBrandingAssets` | Assets and branding files |
-| `export.inventoryGroupMembership` | Group member enumeration |
+| Setting                                    | Capability not implemented     |
+| ------------------------------------------ | ------------------------------ |
+| `export.includeLibraryDocuments`           | Library file binaries          |
+| `export.includeListAttachments`            | List attachment files          |
+| `export.includeListItemVersions`           | Record version history         |
+| `export.includePagesAndPageContents`       | Pages and page bodies          |
+| `export.includeFilesAndBrandingAssets`     | Assets and branding files      |
+| `export.inventoryGroupMembership`          | Group member enumeration       |
 | `export.inventoryItemAndFolderPermissions` | Item/folder security inventory |
-| `export.experimentalProvisioningEngine` | Experimental extraction engine |
+| `export.experimentalProvisioningEngine`    | Experimental extraction engine |
 
 `target`, `deployment`, `paths.packageRoot` and `projectName` do not activate additional export or deployment behavior. In particular, `deployment.importListData` does not import records, and `deployment.applySecurity` does not apply permissions. The exporter writes to the source inventory/output files; it does not provision a target.
 
@@ -342,12 +344,12 @@ List 1 of 11: BMI Cost Center
 Export data from 'BMI Cost Center'? [y/N]: yes
 ```
 
-| Your answer | Result |
-| --- | --- |
-| `y` or `yes`, in any letter case | Select this list's records. |
-| `n` or `no` | Skip this list's records. |
-| Enter with no text | Skip this list's records. |
-| Anything else | Repeat the question for the same list. |
+| Your answer                      | Result                                 |
+| -------------------------------- | -------------------------------------- |
+| `y` or `yes`, in any letter case | Select this list's records.            |
+| `n` or `no`                      | Skip this list's records.              |
+| Enter with no text               | Skip this list's records.              |
+| Anything else                    | Repeat the question for the same list. |
 
 **All list decisions are collected before the first list record is read.** There is no final Yes-to-all approval, no automatic dependency selection and no command-line switch that bypasses these questions.
 
@@ -446,19 +448,19 @@ runs/<run-id>/
 
 Early failures may leave only some of these files. An empty confirmed list has a valid, zero-byte `items.jsonl` and an exported count of zero.
 
-| File | Purpose and useful fields |
-| --- | --- |
-| `manifest.json` | Run ID, source URL, timestamps, PnP/PowerShell versions, webs, overall status, list-data summary, inspection summary, warnings/errors and deployment readiness. |
-| `list-data-selection.json` | `confirmationMode`, `approved`, `reason`, selected `lists`, and every Yes/No `decision`. |
-| `inspection.md` | Readable results, selected list counts, findings, business lookup dependencies and remaining scope limits. |
-| `inspection.json` | Detailed field profiles for all inventoried lists, including unselected ones, plus dependencies, template findings and validation counts. |
-| `web.json`, `groups.json`, `roles.json` | Web/security metadata, group metadata and role definitions. Groups do not include member lists. Role masks preserve numeric high/low values and readable permission kinds. |
-| `lists.json` | Discovered list identities, titles, types, hidden flags, item counts and list security summaries. |
-| `*-fields.json` / `data/.../fields.json` | Original field names, types and schema XML. The data copy is checked against inventory. |
-| `template.xml` | Raw PnP provisioning XML. It can include security settings; extraction does not approve applying them to another site. |
-| `export.json` | List identity, status, counts, timestamps, expected/requested fields, property mappings and exclusions; failed lists also include structured failure context. |
-| `items.jsonl` | One JSON object per exported item. Each has `sourceItemId` and a `values` dictionary keyed by field internal name. |
-| `items.partial.jsonl` | Incomplete list output, retained to diagnose failure. It is not a completed list export. |
+| File                                     | Purpose and useful fields                                                                                                                                                  |
+| ---------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `manifest.json`                          | Run ID, source URL, timestamps, PnP/PowerShell versions, webs, overall status, list-data summary, inspection summary, warnings/errors and deployment readiness.            |
+| `list-data-selection.json`               | `confirmationMode`, `approved`, `reason`, selected `lists`, and every Yes/No `decision`.                                                                                   |
+| `inspection.md`                          | Readable results, selected list counts, findings, business lookup dependencies and remaining scope limits.                                                                 |
+| `inspection.json`                        | Detailed field profiles for all inventoried lists, including unselected ones, plus dependencies, template findings and validation counts.                                  |
+| `web.json`, `groups.json`, `roles.json`  | Web/security metadata, group metadata and role definitions. Groups do not include member lists. Role masks preserve numeric high/low values and readable permission kinds. |
+| `lists.json`                             | Discovered list identities, titles, types, hidden flags, item counts and list security summaries.                                                                          |
+| `*-fields.json` / `data/.../fields.json` | Original field names, types and schema XML. The data copy is checked against inventory.                                                                                    |
+| `template.xml`                           | Raw PnP provisioning XML. It can include security settings; extraction does not approve applying them to another site.                                                     |
+| `export.json`                            | List identity, status, counts, timestamps, expected/requested fields, property mappings and exclusions; failed lists also include structured failure context.              |
+| `items.jsonl`                            | One JSON object per exported item. Each has `sourceItemId` and a `values` dictionary keyed by field internal name.                                                         |
+| `items.partial.jsonl`                    | Incomplete list output, retained to diagnose failure. It is not a completed list export.                                                                                   |
 
 The list title is metadata; output directories use GUIDs. Inventory, template and selected-data counts need not match because their scopes differ.
 
@@ -468,22 +470,22 @@ The list title is metadata; output directories use GUIDs. Inventory, template an
 
 Read the overall status and the list-data status together.
 
-| `manifest.status` | Meaning and next step |
-| --- | --- |
-| `running` | Work started but no final status is recorded. An active or interrupted run is not complete. |
-| `completed` | Artifact inspection found no integrity errors or extraction warnings. Review migration findings and confirm the intended data was selected. |
-| `completed-with-warnings` | Export artifacts exist, but specific extraction findings need review in `inspection.md` / `inspection.json`. |
-| `failed` | A request, extraction, serialization or inspection failed. Read `errors` and any affected list's `export.json`. |
-| `completed-with-limitations` | Legacy status printed unconditionally by an earlier implementation. Run offline inspection to determine the actual findings. |
+| `manifest.status`            | Meaning and next step                                                                                                                       |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| `running`                    | Work started but no final status is recorded. An active or interrupted run is not complete.                                                 |
+| `completed`                  | Artifact inspection found no integrity errors or extraction warnings. Review migration findings and confirm the intended data was selected. |
+| `completed-with-warnings`    | Export artifacts exist, but specific extraction findings need review in `inspection.md` / `inspection.json`.                                |
+| `failed`                     | A request, extraction, serialization or inspection failed. Read `errors` and any affected list's `export.json`.                             |
+| `completed-with-limitations` | Legacy status printed unconditionally by an earlier implementation. Run offline inspection to determine the actual findings.                |
 
-| `manifest.listData.status` | Meaning |
-| --- | --- |
-| `disabled` | `includeListItems` was false; record export was not requested. |
-| `declined` | Lists were offered, but none was answered Yes. |
-| `empty-selection` | No eligible generic lists were available for selection. |
-| `in-progress` | The approved list-data phase started and is not yet finalized. |
-| `exported` | All selected lists completed record writing. An overall `failed` status can still indicate a later inspection failure. |
-| `failed` | The active data phase failed. Previously completed list files may remain, but the run is not a successful package. |
+| `manifest.listData.status` | Meaning                                                                                                                |
+| -------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| `disabled`                 | `includeListItems` was false; record export was not requested.                                                         |
+| `declined`                 | Lists were offered, but none was answered Yes.                                                                         |
+| `empty-selection`          | No eligible generic lists were available for selection.                                                                |
+| `in-progress`              | The approved list-data phase started and is not yet finalized.                                                         |
+| `exported`                 | All selected lists completed record writing. An overall `failed` status can still indicate a later inspection failure. |
+| `failed`                   | The active data phase failed. Previously completed list files may remain, but the run is not a successful package.     |
 
 Inspection reports use `passed`, `passed-with-warnings`, or `failed`. Their `warningCount` counts **extraction** warnings, not migration-only warnings. For example, `template-security` can appear as a migration warning while extraction passes. Always review `findings`, even when that count is zero.
 
@@ -528,14 +530,14 @@ It cannot prove the source did not change during export, that the signed-in user
 
 The run `20261123T190059Z-9099f9ee` was inspected offline after the fixes:
 
-| Measure | Result |
-| --- | ---: |
-| Confirmed lists | 5 |
-| Exported records | 9 |
-| Selected field definitions | 461 |
-| Field values checked across records | 813 |
-| Extraction errors | 0 |
-| Extraction warnings | 0 |
+| Measure                             | Result |
+| ----------------------------------- | -----: |
+| Confirmed lists                     |      5 |
+| Exported records                    |      9 |
+| Selected field definitions          |    461 |
+| Field values checked across records |    813 |
+| Extraction errors                   |      0 |
+| Extraction warnings                 |      0 |
 
 All populated business lookup references resolved within the selected data. The raw template contained two list security sections, reported as a migration finding. These results describe that saved run, not future live executions. See the [capabilities review](PnP%20Pipelines/Export-capabilities-and-limitations.md) for details.
 
@@ -647,20 +649,20 @@ Actual rows contain all expected fields and use their **internal names**, which 
 
 ## Field coverage and extraction limits
 
-| Field family | Export behavior | Interpretation |
-| --- | --- | --- |
-| Text, note, choice, numbers, currency, boolean, date/time, GUID | Preserves returned values. Multichoice preserves array shape. | Current values only; rich text can contain links to uncopied assets. |
-| Lookup / multiple lookup | Stores `kind`, `sourceLookupId`, `displayValue`; multiple values remain arrays. | Source IDs require destination mapping. |
-| Person / group | Stores `kind = user`, source lookup ID, display value and email when available. | Email may be absent; identity mapping is separate. |
-| URL | Stores `kind = url`, URL and description. | No download of linked files. |
-| Content type ID | Stores `kind = contentTypeId` and `sourceId`. | Original source identity. |
-| Built-in `ContentType` | Reads `ContentType.Name` through the content type property. | Avoids the invalid indexed-field request observed in the source. |
-| Managed metadata | Stores term GUID, label and source WssId; supports single/multiple terms. | Does not export term store definitions or map destination WssIds. |
-| Geolocation | Stores latitude, longitude, altitude and measure. | Modern Location is a separate field representation. |
-| Computed/calculated and system fields | Preserves the returned result and schema. | Exported values are not necessarily writable on import. |
-| Modern Location / image payloads | Preserves returned strings verbatim. | Other unsupported object shapes fail; embedded image assets are not copied. |
-| Attachments | Preserves the attachment-present flag. | A true flag generates an excluded-content warning. |
-| Unknown/custom types | Supported returned primitive/typed values can be retained; unknown schema types are flagged. | Unsupported complex objects fail with field context instead of being silently converted to display strings. |
+| Field family                                                    | Export behavior                                                                              | Interpretation                                                                                              |
+| --------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| Text, note, choice, numbers, currency, boolean, date/time, GUID | Preserves returned values. Multichoice preserves array shape.                                | Current values only; rich text can contain links to uncopied assets.                                        |
+| Lookup / multiple lookup                                        | Stores `kind`, `sourceLookupId`, `displayValue`; multiple values remain arrays.              | Source IDs require destination mapping.                                                                     |
+| Person / group                                                  | Stores `kind = user`, source lookup ID, display value and email when available.              | Email may be absent; identity mapping is separate.                                                          |
+| URL                                                             | Stores `kind = url`, URL and description.                                                    | No download of linked files.                                                                                |
+| Content type ID                                                 | Stores `kind = contentTypeId` and `sourceId`.                                                | Original source identity.                                                                                   |
+| Built-in `ContentType`                                          | Reads `ContentType.Name` through the content type property.                                  | Avoids the invalid indexed-field request observed in the source.                                            |
+| Managed metadata                                                | Stores term GUID, label and source WssId; supports single/multiple terms.                    | Does not export term store definitions or map destination WssIds.                                           |
+| Geolocation                                                     | Stores latitude, longitude, altitude and measure.                                            | Modern Location is a separate field representation.                                                         |
+| Computed/calculated and system fields                           | Preserves the returned result and schema.                                                    | Exported values are not necessarily writable on import.                                                     |
+| Modern Location / image payloads                                | Preserves returned strings verbatim.                                                         | Other unsupported object shapes fail; embedded image assets are not copied.                                 |
+| Attachments                                                     | Preserves the attachment-present flag.                                                       | A true flag generates an excluded-content warning.                                                          |
+| Unknown/custom types                                            | Supported returned primitive/typed values can be retained; unknown schema types are flagged. | Unsupported complex objects fail with field context instead of being silently converted to display strings. |
 
 Explicit field-by-ID reads address the query projection issue documented by [Get-PnPListItem](https://pnp.github.io/powershell/cmdlets/Get-PnPListItem.html#-fields). This solution also explicitly loads the native `Id` property and handles the built-in content type name separately. These changes do not make every custom field or SharePoint feature universally exportable.
 
@@ -674,14 +676,14 @@ See [Export capabilities and limitations](PnP%20Pipelines/Export-capabilities-an
 
 Start with the saved files. An unsuccessful export does not automatically require a new sign-in to diagnose it.
 
-| Symptom | First place to look |
-| --- | --- |
-| Script stops before sign-in | Configuration file, PowerShell version, installed module and local path |
-| Authentication or access fails | Console error and `manifest.json`, if the run directory was created |
-| A particular list/item fails | That list's `export.json`: `error`, `failure.operation`, `failure.sourceItemId` |
-| Export completes with warnings | `inspection.md`, then structured `findings` in `inspection.json` |
-| Expected records are absent | `list-data-selection.json`, `manifest.listData.status`, and per-list counts |
-| Historical “with limitations” message | Run the offline inspection script against that saved run |
+| Symptom                               | First place to look                                                             |
+| ------------------------------------- | ------------------------------------------------------------------------------- |
+| Script stops before sign-in           | Configuration file, PowerShell version, installed module and local path         |
+| Authentication or access fails        | Console error and `manifest.json`, if the run directory was created             |
+| A particular list/item fails          | That list's `export.json`: `error`, `failure.operation`, `failure.sourceItemId` |
+| Export completes with warnings        | `inspection.md`, then structured `findings` in `inspection.json`                |
+| Expected records are absent           | `list-data-selection.json`, `manifest.listData.status`, and per-list counts     |
+| Historical “with limitations” message | Run the offline inspection script against that saved run                        |
 
 <details>
 <summary><strong>Configuration or module errors — click to expand</strong></summary>
@@ -733,15 +735,15 @@ Folder records stop the list export because preserving their hierarchy is not im
 <details>
 <summary><strong>Warnings about counts, lookup targets, attachments or append-only notes — click to expand</strong></summary>
 
-| Finding code | Interpretation |
-| --- | --- |
-| `source-count-changed` | Exported rows differ from SharePoint's reported count; source changes or visibility differences need review. |
-| `lookup-target-not-exported` | A schema dependency falls outside the selected target data; it is a migration finding. |
-| `unresolved-lookup-items` | Populated referenced IDs are absent from the exported target rows. |
-| `lookup-value-unverifiable` | A non-null lookup does not carry a positive typed source ID that the inspector can check. |
-| `attachments-excluded` | Some exported records indicate attachments; the files are outside this export. |
-| `append-history-excluded` | An append-only note needs version/history extraction to preserve its historical entries. |
-| `field-type-review` | A selected field uses a schema type whose specific completeness needs review. |
+| Finding code                 | Interpretation                                                                                               |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| `source-count-changed`       | Exported rows differ from SharePoint's reported count; source changes or visibility differences need review. |
+| `lookup-target-not-exported` | A schema dependency falls outside the selected target data; it is a migration finding.                       |
+| `unresolved-lookup-items`    | Populated referenced IDs are absent from the exported target rows.                                           |
+| `lookup-value-unverifiable`  | A non-null lookup does not carry a positive typed source ID that the inspector can check.                    |
+| `attachments-excluded`       | Some exported records indicate attachments; the files are outside this export.                               |
+| `append-history-excluded`    | An append-only note needs version/history extraction to preserve its historical entries.                     |
+| `field-type-review`          | A selected field uses a schema type whose specific completeness needs review.                                |
 
 Use the field/list identifiers in the report to assess the actual limitation. Selecting referenced list data on a later run requires fresh Yes answers. No unsupported content switch should be enabled merely to suppress a warning.
 
@@ -779,11 +781,11 @@ pwsh -NoProfile -File './PnP Pipelines/tests/Test-ExportOrchestration.ps1'
 pwsh -NoProfile -File './PnP Pipelines/tests/Test-ExportInspection.ps1'
 ```
 
-| Suite | Coverage |
-| --- | --- |
-| Foundation | Configuration validation, selection/confirmation rules and basic value behavior |
+| Suite         | Coverage                                                                                                                                          |
+| ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Foundation    | Configuration validation, selection/confirmation rules and basic value behavior                                                                   |
 | Orchestration | Mocked discovery through export, all confirmations before record reads, fields/IDs, taxonomy, geolocation, counts, streaming and failure handling |
-| Inspection | Saved-artifact integrity, dependencies, confirmation evidence, template checks, array preservation and typed-value fixtures |
+| Inspection    | Saved-artifact integrity, dependencies, confirmation evidence, template checks, array preservation and typed-value fixtures                       |
 
 The 23 November 2026 enhancement verification passed **129 offline checks**. That recorded result does not replace testing after later changes, and these suites do not establish live compatibility with every source schema or PnP version.
 
@@ -826,18 +828,18 @@ The 23 November 2026 enhancement verification passed **129 offline checks**. Tha
 
 ## Related documents and references
 
-| Resource | Use |
-| --- | --- |
-| [Pipeline implementation README](PnP%20Pipelines/README.md) | Concise implementation overview |
-| [Capabilities and limitations](PnP%20Pipelines/Export-capabilities-and-limitations.md) | Detailed framework, schema and field coverage review |
-| [Example environment configuration](config/environment.example.json) | Complete supported input schema |
-| [Example selection file](config/list-data-allowlist.example.json) | Illustrative shape; actual selection is generated by discovery/prompts |
-| [Export entry script](PnP%20Pipelines/Invoke-SiteCollectionExport.ps1) | Live inventory, template and confirmed-data orchestration |
-| [Inspection entry script](PnP%20Pipelines/Invoke-ExportInspection.ps1) | Offline validation of existing runs |
-| [Site collection provisioning plan](PnP%20Pipelines/Site-collection-provisioning-plan.md) | Future design; not all planned behavior is implemented |
-| [Destination provisioning and security review](PnP%20Pipelines/Destination-provisioning-and-security-review.md) | Future destination/security decisions |
-| [PnP installation documentation](https://pnp.github.io/powershell/articles/installation.html) | Module installation and runtime requirements |
-| [PnP authentication documentation](https://pnp.github.io/powershell/articles/authentication.html) | App registration and authentication concepts |
-| [Get-PnPListItem documentation](https://pnp.github.io/powershell/cmdlets/Get-PnPListItem.html) | Retrieval parameters and field projection behavior |
+| Resource                                                                                                        | Use                                                                    |
+| --------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| [Pipeline implementation README](PnP%20Pipelines/README.md)                                                     | Concise implementation overview                                        |
+| [Capabilities and limitations](PnP%20Pipelines/Export-capabilities-and-limitations.md)                          | Detailed framework, schema and field coverage review                   |
+| [Example environment configuration](config/environment.example.json)                                            | Complete supported input schema                                        |
+| [Example selection file](config/list-data-allowlist.example.json)                                               | Illustrative shape; actual selection is generated by discovery/prompts |
+| [Export entry script](PnP%20Pipelines/Invoke-SiteCollectionExport.ps1)                                          | Live inventory, template and confirmed-data orchestration              |
+| [Inspection entry script](PnP%20Pipelines/Invoke-ExportInspection.ps1)                                          | Offline validation of existing runs                                    |
+| [Site collection provisioning plan](PnP%20Pipelines/Site-collection-provisioning-plan.md)                       | Future design; not all planned behavior is implemented                 |
+| [Destination provisioning and security review](PnP%20Pipelines/Destination-provisioning-and-security-review.md) | Future destination/security decisions                                  |
+| [PnP installation documentation](https://pnp.github.io/powershell/articles/installation.html)                   | Module installation and runtime requirements                           |
+| [PnP authentication documentation](https://pnp.github.io/powershell/articles/authentication.html)               | App registration and authentication concepts                           |
+| [Get-PnPListItem documentation](https://pnp.github.io/powershell/cmdlets/Get-PnPListItem.html)                  | Retrieval parameters and field projection behavior                     |
 
 [Back to top](#top)

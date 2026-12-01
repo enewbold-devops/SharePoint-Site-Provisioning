@@ -1,5 +1,7 @@
 # Site collection export: initial implementation
 
+## Alan Newbold | AI Solutions Engineer | developer@e-newbold.com
+
 This is an early, read-only export foundation. It is not a complete migration or provisioning tool. It requires PowerShell 7.4 or later, PnP.PowerShell 3.5.0 or later, a SharePoint Online site collection root URL, and a tenant-approved Entra app registration and user permissions. Only interactive authentication is implemented. The caller needs rights to inspect all intended webs, lists, role assignments and role definitions; successful sign-in does not establish complete coverage.
 
 1. Copy `../config/environment.example.json` to `../config/environment.json` after preserving any existing local values. Fill in the source tenant URL, tenant ID or domain and application client ID. The existing four-field environment format is not compatible with the proposed schema. Do not put credentials in the file.
